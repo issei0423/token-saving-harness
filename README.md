@@ -42,6 +42,7 @@ Claude Code のトークンを節約するためのハーネスです。中身�
 | [statusline/statusline-tee.sh](statusline/statusline-tee.sh) | ステータスラインに渡る使用率を保存する（`budget.sh` が読む） |
 | [token/](token/) | トークン節約の決め（読み込み・振り分け・係への渡し方）と実測 |
 | [tests/](tests/) | テスト（`bash tests/run.sh`） |
+| [AGENTS.md](AGENTS.md)・[CLAUDE.md](CLAUDE.md) | このリポジトリで作業する人と AI の決まり（構成・コマンド・PR・オーケストレーションの要約）。`CLAUDE.md` は `AGENTS.md` を取り込むだけ |
 
 ## 入れ方
 
