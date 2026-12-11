@@ -37,6 +37,7 @@ One machine, October–November 2026, measured on the author's private version t
 | `core/budget.sh` | Reads the 5-hour and 7-day usage and answers `GO` / `STOP` before a new agent is launched |
 | `statusline/statusline-tee.sh` | Saves the usage numbers that Claude Code passes to the status line |
 | `token/` | Loading rules, model routing, briefing rules, measurements |
+| `AGENTS.md`, `CLAUDE.md` | Rules for people and AI working on this repository (layout, commands, PRs, orchestration summary, in Japanese). `CLAUDE.md` only imports `AGENTS.md` |
 
 ## Install
 
